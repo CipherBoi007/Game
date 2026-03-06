@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>gamescope · dashboard</title>
+    <link rel="stylesheet" href="../assets/css/base.css">
+    <link rel="stylesheet" href="../assets/css/layout.css">
+    <link rel="stylesheet" href="../assets/css/components.css">
+    <link rel="stylesheet" href="../assets/css/pages.css">
+</head>
+<body>
+    <div class="app-layout">
+        <!-- sidebar -->
+        <aside class="app-sidebar">
+            <div class="sidebar-header">
+                <div class="sidebar-logo">gamescope</div>
+                <div class="sidebar-badge">studio pro</div>
+            </div>
+
+            <!-- primary navigation -->
+            <nav class="sidebar-nav">
+                <div class="nav-section">
+                    <div class="nav-section-title">overview</div>
+                    <a href="dashboard.html" class="nav-item active">
+                        <span class="nav-icon">📊</span>
+                        <span>dashboard</span>
+                        <span class="nav-badge">3</span>
+                    </a>
+                    <a href="discover.html" class="nav-item">
+                        <span class="nav-icon">🔍</span>
+                        <span>discover</span>
+                        <span class="nav-badge new">12</span>
+                    </a>
+                    <a href="library.html" class="nav-item">
+                        <span class="nav-icon">📚</span>
+                        <span>library</span>
+                        <span class="nav-badge">24</span>
+                    </a>
+                </div>
+
+                <div class="nav-section">
+                    <div class="nav-section-title">analytics</div>
+                    <a href="#reports" class="nav-item">
+                        <span class="nav-icon">📈</span>
+                        <span>reports</span>
+                    </a>
+                    <a href="#insights" class="nav-item">
+                        <span class="nav-icon">🎯</span>
+                        <span>insights</span>
+                        <span class="nav-badge">beta</span>
+                    </a>
+                </div>
+
+                <div class="nav-section">
+                    <div class="nav-section-title">team</div>
+                    <a href="#members" class="nav-item">
+                        <span class="nav-icon">👥</span>
+                        <span>members</span>
+                    </a>
+                    <a href="settings.html" class="nav-item">
+                        <span class="nav-icon">⚙️</span>
+                        <span>settings</span>
+                    </a>
+                </div>
+            </nav>
+
+            <!-- user profile -->
+            <div class="sidebar-profile">
+                <div class="profile-avatar">
+                    <img src="https://ui-avatars.com/api/?name=Alex+Chen&background=1e1e1e&color=eaeaea&size=40" alt="avatar">
+                </div>
+                <div class="profile-info">
+                    <div class="profile-name">Alex Chen</div>
+                    <div class="profile-role">Lead Developer · Stellarforge</div>
+                </div>
+                <button class="profile-menu" id="profile-menu">⌄</button>
+            </div>
+
+            <!-- quick actions -->
+            <div class="sidebar-quick">
+                <button class="btn btn-primary btn-block">
+                    <span class="btn-icon">+</span>
+                    new release
+                </button>
+            </div>
+        </aside>
+
+        <!-- main content -->
+        <main class="app-main">
+            <!-- top bar -->
+            <div class="main-topbar">
+                <div class="topbar-left">
+                    <h1 class="page-title">dashboard</h1>
+                    <div class="page-actions">
+                        <button class="btn btn-icon-only">↻</button>
+                        <button class="btn btn-icon-only">⋯</button>
+                    </div>
+                </div>
+                <div class="topbar-right">
+                    <div class="date-range">
+                        <span class="date-label">last 30 days</span>
+                        <button class="btn btn-small">custom</button>
+                    </div>
+                    <div class="search-box">
+                        <span class="search-icon">🔍</span>
+                        <input type="text" placeholder="search..." class="search-input">
+                    </div>
+                </div>
+            </div>
+
+            <!-- quick stats -->
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-header">
+                        <span class="stat-label">total downloads</span>
+                        <span class="stat-trend positive">↑ 23%</span>
+                    </div>
+                    <div class="stat-value">2.4M</div>
+                    <div class="stat-footer">+342k this month</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-header">
+                        <span class="stat-label">active players</span>
+                        <span class="stat-trend positive">↑ 12%</span>
+                    </div>
+                    <div class="stat-value">847k</div>
+                    <div class="stat-footer">daily active users</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-header">
+                        <span class="stat-label">revenue</span>
+                        <span class="stat-trend positive">↑ 8%</span>
+                    </div>
+                    <div class="stat-value">$124K</div>
+                    <div class="stat-footer">net this month</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-header">
+                        <span class="stat-label">crash rate</span>
+                        <span class="stat-trend negative">↓ 2.1%</span>
+                    </div>
+                    <div class="stat-value">0.8%</div>
+                    <div class="stat-footer">below industry avg</div>
+                </div>
+            </div>
+
+            <!-- main dashboard grid -->
+            <div class="dashboard-grid">
+                <!-- recent activity -->
+                <div class="dashboard-card activity-card">
+                    <div class="card-header">
+                        <h3>recent activity</h3>
+                        <div class="card-header-actions">
+                            <span class="badge">live</span>
+                            <button class="btn-icon">⋯</button>
+                        </div>
+                    </div>
+                    <div class="activity-feed">
+                        <div class="activity-item">
+                            <div class="activity-icon">🎮</div>
+                            <div class="activity-content">
+                                <div class="activity-title">cybernexus patch 2.1 deployed</div>
+                                <div class="activity-meta">2 hours ago · 98% positive</div>
+                            </div>
+                            <span class="badge success">live</span>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-icon">📦</div>
+                            <div class="activity-content">
+                                <div class="activity-title">new build uploaded: stellaris 3.4</div>
+                                <div class="activity-meta">5 hours ago · processing</div>
+                            </div>
+                            <span class="badge">pending</span>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-icon">📊</div>
+                            <div class="activity-content">
+                                <div class="activity-title">weekly report generated</div>
+                                <div class="activity-meta">yesterday · 12.4k players</div>
+                            </div>
+                            <button class="btn-icon">↓</button>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-icon">🐛</div>
+                            <div class="activity-content">
+                                <div class="activity-title">critical issue fixed in build 234</div>
+                                <div class="activity-meta">yesterday · hotfix deployed</div>
+                            </div>
+                            <span class="badge success">resolved</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <a href="#all-activity">view all activity →</a>
+                    </div>
+                </div>
+
+                <!-- top games -->
+                <div class="dashboard-card games-card">
+                    <div class="card-header">
+                        <h3>top performing games</h3>
+                        <a href="#all-games" class="card-link">view all</a>
+                    </div>
+                    <div class="games-list">
+                        <div class="game-item">
+                            <div class="game-rank">1</div>
+                            <div class="game-info">
+                                <div class="game-name">cybernexus</div>
+                                <div class="game-meta">action · 234k players</div>
+                            </div>
+                            <div class="game-stats">
+                                <span class="trend up">↑ 34%</span>
+                            </div>
+                        </div>
+                        <div class="game-item">
+                            <div class="game-rank">2</div>
+                            <div class="game-info">
+                                <div class="game-name">stellaris</div>
+                                <div class="game-meta">strategy · 189k players</div>
+                            </div>
+                            <div class="game-stats">
+                                <span class="trend up">↑ 12%</span>
+                            </div>
+                        </div>
+                        <div class="game-item">
+                            <div class="game-rank">3</div>
+                            <div class="game-info">
+                                <div class="game-name">hollow knight</div>
+                                <div class="game-meta">action · 156k players</div>
+                            </div>
+                            <div class="game-stats">
+                                <span class="trend down">↓ 4%</span>
+                            </div>
+                        </div>
+                        <div class="game-item">
+                            <div class="game-rank">4</div>
+                            <div class="game-info">
+                                <div class="game-name">disco elysium</div>
+                                <div class="game-meta">rpg · 98k players</div>
+                            </div>
+                            <div class="game-stats">
+                                <span class="trend up">↑ 8%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- storage & usage -->
+                <div class="dashboard-card storage-card">
+                    <div class="card-header">
+                        <h3>storage & bandwidth</h3>
+                    </div>
+                    <div class="storage-meter">
+                        <div class="meter-label">
+                            <span>storage used</span>
+                            <span>342 GB / 500 GB</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 68%"></div>
+                        </div>
+                    </div>
+                    <div class="storage-meter">
+                        <div class="meter-label">
+                            <span>bandwidth this month</span>
+                            <span>2.1 TB / 5 TB</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 42%"></div>
+                        </div>
+                    </div>
+                    <div class="storage-quick">
+                        <div class="quick-item">
+                            <span>cdn usage</span>
+                            <span>1.8 TB</span>
+                        </div>
+                        <div class="quick-item">
+                            <span>api calls</span>
+                            <span>2.4M</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- team activity -->
+                <div class="dashboard-card team-card">
+                    <div class="card-header">
+                        <h3>team activity</h3>
+                        <button class="btn-icon">⋯</button>
+                    </div>
+                    <div class="team-list">
+                        <div class="team-member">
+                            <div class="member-avatar">AC</div>
+                            <div class="member-info">
+                                <div class="member-name">Alex Chen</div>
+                                <div class="member-action">deployed build 2.1</div>
+                            </div>
+                            <span class="time">5m ago</span>
+                        </div>
+                        <div class="team-member">
+                            <div class="member-avatar">JR</div>
+                            <div class="member-info">
+                                <div class="member-name">Jamie Rivera</div>
+                                <div class="member-action">approved PR #234</div>
+                            </div>
+                            <span class="time">1h ago</span>
+                        </div>
+                        <div class="team-member">
+                            <div class="member-avatar">SK</div>
+                            <div class="member-info">
+                                <div class="member-name">Sam Kim</div>
+                                <div class="member-action">updated documentation</div>
+                            </div>
+                            <span class="time">3h ago</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- quick actions bar -->
+            <div class="quick-actions-bar">
+                <button class="action-chip">
+                    <span>⚡</span> new release
+                </button>
+                <button class="action-chip">
+                    <span>📊</span> generate report
+                </button>
+                <button class="action-chip">
+                    <span>👥</span> invite team
+                </button>
+                <button class="action-chip">
+                    <span>🔧</span> run diagnostics
+                </button>
+            </div>
+        </main>
+    </div>
+
+    <!-- profile dropdown menu (hidden by default) -->
+    <div class="dropdown-menu" id="profile-dropdown">
+        <a href="#profile" class="dropdown-item">your profile</a>
+        <a href="#account" class="dropdown-item">account settings</a>
+        <a href="#billing" class="dropdown-item">billing</a>
+        <div class="dropdown-divider"></div>
+        <a href="../index.html" class="dropdown-item">sign out</a>
+    </div>
+
+    <script src="../assets/js/ui.js"></script>
+    <script src="../assets/js/games.js"></script>
+    <script src="../assets/js/dashboard.js"></script>
+</body>
+</html>

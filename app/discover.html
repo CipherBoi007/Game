@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>gamescope · discover new games</title>
+    <link rel="stylesheet" href="../assets/css/base.css">
+    <link rel="stylesheet" href="../assets/css/layout.css">
+    <link rel="stylesheet" href="../assets/css/components.css">
+    <link rel="stylesheet" href="../assets/css/pages.css">
+</head>
+<body>
+    <div class="app-layout">
+        <aside class="app-sidebar">
+            <div class="sidebar-header">
+                <div class="sidebar-logo">gamescope</div>
+                <div class="sidebar-badge">discover</div>
+            </div>
+
+            <nav class="sidebar-nav">
+                <div class="nav-section">
+                    <a href="dashboard.html" class="nav-item">
+                        <span class="nav-icon">📊</span>
+                        <span>dashboard</span>
+                    </a>
+                    <a href="discover.html" class="nav-item active">
+                        <span class="nav-icon">🔍</span>
+                        <span>discover</span>
+                        <span class="nav-badge new">12</span>
+                    </a>
+                    <a href="library.html" class="nav-item">
+                        <span class="nav-icon">📚</span>
+                        <span>library</span>
+                        <span class="nav-badge">24</span>
+                    </a>
+                    <a href="settings.html" class="nav-item">
+                        <span class="nav-icon">⚙️</span>
+                        <span>settings</span>
+                    </a>
+                </div>
+            </nav>
+
+            <!-- discovery filters quick -->
+            <div class="sidebar-filters">
+                <div class="filter-section">
+                    <div class="filter-title">my tags</div>
+                    <div class="filter-tags">
+                        <span class="tag">action</span>
+                        <span class="tag active">rpg</span>
+                        <span class="tag">strategy</span>
+                        <span class="tag">indie</span>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <main class="app-main">
+            <div class="main-topbar">
+                <div class="topbar-left">
+                    <h1 class="page-title">discover</h1>
+                    <div class="page-actions">
+                        <button class="btn btn-icon-only">🔔</button>
+                    </div>
+                </div>
+                <div class="topbar-right">
+                    <div class="search-box large">
+                        <span class="search-icon">🔍</span>
+                        <input type="text" placeholder="search games, genres, developers..." class="search-input">
+                        <span class="search-hint">⌘K</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- category tabs -->
+            <div class="category-tabs">
+                <button class="tab active">for you</button>
+                <button class="tab">trending</button>
+                <button class="tab">new releases</button>
+                <button class="tab">coming soon</button>
+                <button class="tab">top rated</button>
+                <button class="tab">genres</button>
+            </div>
+
+            <!-- featured section -->
+            <section class="featured-section">
+                <div class="section-header-with-link">
+                    <h2 class="section-title">featured releases</h2>
+                    <a href="#all-featured" class="section-link">view all →</a>
+                </div>
+                <div class="featured-grid">
+                    <div class="featured-card large">
+                        <div class="featured-image"></div>
+                        <div class="featured-content">
+                            <div class="featured-badge">just released</div>
+                            <h3>cybernexus: directors cut</h3>
+                            <p>enhanced edition with new content and ray tracing</p>
+                            <div class="featured-meta">
+                                <span>action · rpg</span>
+                                <span>4.8 ★</span>
+                            </div>
+                            <button class="btn btn-primary">learn more</button>
+                        </div>
+                    </div>
+                    <div class="featured-card">
+                        <div class="featured-image small"></div>
+                        <div class="featured-content">
+                            <h4>stellaris: overlord</h4>
+                            <div class="featured-meta">
+                                <span>strategy</span>
+                                <span>4.5 ★</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="featured-card">
+                        <div class="featured-image small"></div>
+                        <div class="featured-content">
+                            <h4>hollow knight: silksong</h4>
+                            <div class="featured-meta">
+                                <span>action</span>
+                                <span>coming soon</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- filter bar -->
+            <div class="discover-filter-bar">
+                <div class="filter-group">
+                    <span class="filter-label">genres:</span>
+                    <select class="filter-select">
+                        <option>all genres</option>
+                        <option>action</option>
+                        <option>rpg</option>
+                        <option>strategy</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <span class="filter-label">platform:</span>
+                    <select class="filter-select">
+                        <option>all platforms</option>
+                        <option>windows</option>
+                        <option>mac</option>
+                        <option>linux</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <span class="filter-label">sort by:</span>
+                    <select class="filter-select">
+                        <option>relevance</option>
+                        <option>newest</option>
+                        <option>popular</option>
+                        <option>rating</option>
+                    </select>
+                </div>
+                <div class="filter-actions">
+                    <button class="btn btn-secondary">reset filters</button>
+                    <span class="result-count">247 results</span>
+                </div>
+            </div>
+
+            <!-- discover grid -->
+            <div class="discover-grid" id="discover-grid">
+                <!-- populated by games.js -->
+            </div>
+
+            <!-- load more -->
+            <div class="pagination">
+                <button class="btn btn-block btn-load-more">load more games</button>
+            </div>
+        </main>
+    </div>
+
+    <script src="../assets/js/ui.js"></script>
+    <script src="../assets/js/games.js"></script>
+</body>
+</html>

@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>gamescope · create your account</title>
+    <link rel="stylesheet" href="../assets/css/base.css">
+    <link rel="stylesheet" href="../assets/css/layout.css">
+    <link rel="stylesheet" href="../assets/css/components.css">
+    <link rel="stylesheet" href="../assets/css/pages.css">
+</head>
+<body class="auth-body">
+    <!-- navigation -->
+    <nav class="auth-nav">
+        <div class="auth-nav-container">
+            <a href="../index.html" class="auth-logo">gamescope</a>
+            <div class="auth-nav-links">
+                <a href="../index.html#features">features</a>
+                <a href="../index.html#pricing">pricing</a>
+                <a href="#support">support</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="auth-wrapper">
+        <div class="auth-card register-card">
+            <!-- header with plan selector -->
+            <div class="auth-header">
+                <h1>start shipping games</h1>
+                <p>choose your plan or start free</p>
+            </div>
+
+            <!-- plan toggle -->
+            <div class="plan-toggle">
+                <button class="plan-btn active" data-plan="hobby">hobby (free)</button>
+                <button class="plan-btn" data-plan="pro">pro · $49/mo</button>
+                <button class="plan-btn" data-plan="enterprise">enterprise</button>
+            </div>
+
+            <!-- registration form -->
+            <form id="register-form" class="auth-form">
+                <div class="form-row">
+                    <div class="form-group half">
+                        <label for="first-name" class="form-label">first name</label>
+                        <input type="text" class="input-field" id="first-name" placeholder="alex" required>
+                    </div>
+                    <div class="form-group half">
+                        <label for="last-name" class="form-label">last name</label>
+                        <input type="text" class="input-field" id="last-name" placeholder="chen" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="email" class="form-label">work email</label>
+                    <input type="email" class="input-field" id="email" placeholder="alex@studio.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="company" class="form-label">studio / company</label>
+                    <input type="text" class="input-field" id="company" placeholder="stellarforge games">
+                </div>
+
+                <div class="form-group">
+                    <label for="password" class="form-label">password</label>
+                    <input type="password" class="input-field" id="password" placeholder="create a strong password" required>
+                    <div class="password-strength">
+                        <div class="strength-bar"></div>
+                        <div class="strength-bar"></div>
+                        <div class="strength-bar"></div>
+                        <span class="strength-text">minimum 8 characters</span>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="confirm-password" class="form-label">confirm password</label>
+                    <input type="password" class="input-field" id="confirm-password" placeholder="re-enter password" required>
+                </div>
+
+                <div class="form-group checkbox-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" class="checkbox-input" required>
+                        <span class="checkbox-text">
+                            i agree to the <a href="#terms">terms of service</a> and 
+                            <a href="#privacy">privacy policy</a>
+                        </span>
+                    </label>
+                </div>
+
+                <div class="form-group checkbox-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" class="checkbox-input" checked>
+                        <span class="checkbox-text">
+                            send me product updates and announcements
+                        </span>
+                    </label>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block btn-large" id="register-btn">
+                    create account
+                </button>
+
+                <div class="auth-separator">
+                    <span>or sign up with</span>
+                </div>
+
+                <div class="social-login">
+                    <button type="button" class="btn btn-social">
+                        <span class="social-icon">🍎</span>
+                        apple
+                    </button>
+                    <button type="button" class="btn btn-social">
+                        <span class="social-icon">🪟</span>
+                        microsoft
+                    </button>
+                    <button type="button" class="btn btn-social">
+                        <span class="social-icon">🎮</span>
+                        steam
+                    </button>
+                </div>
+            </form>
+
+            <!-- footer -->
+            <div class="auth-footer">
+                <p>already have an account? <a href="login.html" class="auth-link">sign in →</a></p>
+            </div>
+        </div>
+
+        <!-- feature comparison sidebar -->
+        <div class="auth-features">
+            <h3>all plans include:</h3>
+            <ul class="feature-list">
+                <li>
+                    <span class="feature-check">✓</span>
+                    <div class="feature-text">
+                        <strong>global CDN</strong>
+                        <span>25+ edge locations</span>
+                    </div>
+                </li>
+                <li>
+                    <span class="feature-check">✓</span>
+                    <div class="feature-text">
+                        <strong>real-time analytics</strong>
+                        <span>sub-second latency</span>
+                    </div>
+                </li>
+                <li>
+                    <span class="feature-check">✓</span>
+                    <div class="feature-text">
+                        <strong>api access</strong>
+                        <span>rest & graphql</span>
+                    </div>
+                </li>
+                <li>
+                    <span class="feature-check">✓</span>
+                    <div class="feature-text">
+                        <strong>community support</strong>
+                        <span>discord & forums</span>
+                    </div>
+                </li>
+                <li>
+                    <span class="feature-check">✓</span>
+                    <div class="feature-text">
+                        <strong>sdk access</strong>
+                        <span>all platforms</span>
+                    </div>
+                </li>
+            </ul>
+            <div class="feature-cta">
+                <a href="#compare" class="compare-link">compare plans →</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- trust badges -->
+    <div class="trust-badges">
+        <div class="badge-item">
+            <span>🔒</span>
+            <span>256-bit encryption</span>
+        </div>
+        <div class="badge-item">
+            <span>⚡</span>
+            <span>99.99% uptime SLA</span>
+        </div>
+        <div class="badge-item">
+            <span>🌍</span>
+            <span>GDPR compliant</span>
+        </div>
+        <div class="badge-item">
+            <span>✓</span>
+            <span>soc2 type ii</span>
+        </div>
+    </div>
+
+    <script src="../assets/js/auth.js"></script>
+</body>
+</html>

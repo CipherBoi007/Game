@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>gamescope · your game library</title>
+    <link rel="stylesheet" href="../assets/css/base.css">
+    <link rel="stylesheet" href="../assets/css/layout.css">
+    <link rel="stylesheet" href="../assets/css/components.css">
+    <link rel="stylesheet" href="../assets/css/pages.css">
+</head>
+<body>
+    <div class="app-layout">
+        <aside class="app-sidebar">
+            <div class="sidebar-header">
+                <div class="sidebar-logo">gamescope</div>
+            </div>
+
+            <nav class="sidebar-nav">
+                <div class="nav-section">
+                    <a href="dashboard.html" class="nav-item">
+                        <span class="nav-icon">📊</span>
+                        <span>dashboard</span>
+                    </a>
+                    <a href="discover.html" class="nav-item">
+                        <span class="nav-icon">🔍</span>
+                        <span>discover</span>
+                    </a>
+                    <a href="library.html" class="nav-item active">
+                        <span class="nav-icon">📚</span>
+                        <span>library</span>
+                        <span class="nav-badge">24</span>
+                    </a>
+                    <a href="settings.html" class="nav-item">
+                        <span class="nav-icon">⚙️</span>
+                        <span>settings</span>
+                    </a>
+                </div>
+            </nav>
+
+            <!-- library quick stats -->
+            <div class="sidebar-stats">
+                <div class="stat-row">
+                    <span>installed</span>
+                    <span class="stat-value">12</span>
+                </div>
+                <div class="stat-row">
+                    <span>updates</span>
+                    <span class="stat-value">4</span>
+                </div>
+                <div class="stat-row">
+                    <span>wishlist</span>
+                    <span class="stat-value">8</span>
+                </div>
+            </div>
+        </aside>
+
+        <main class="app-main">
+            <div class="main-topbar">
+                <div class="topbar-left">
+                    <h1 class="page-title">my library</h1>
+                </div>
+                <div class="topbar-right">
+                    <div class="library-views">
+                        <button class="view-btn active">grid</button>
+                        <button class="view-btn">list</button>
+                    </div>
+                    <div class="search-box small">
+                        <span class="search-icon">🔍</span>
+                        <input type="text" placeholder="filter library..." class="search-input">
+                    </div>
+                </div>
+            </div>
+
+            <!-- library stats -->
+            <div class="library-stats-bar">
+                <div class="stat-block">
+                    <div class="stat-block-value">24</div>
+                    <div class="stat-block-label">total games</div>
+                </div>
+                <div class="stat-block">
+                    <div class="stat-block-value">12</div>
+                    <div class="stat-block-label">installed</div>
+                </div>
+                <div class="stat-block">
+                    <div class="stat-block-value">158 GB</div>
+                    <div class="stat-block-label">disk usage</div>
+                </div>
+                <div class="stat-block">
+                    <div class="stat-block-value">4</div>
+                    <div class="stat-block-label">updates</div>
+                </div>
+                <div class="stat-block">
+                    <div class="stat-block-value">2</div>
+                    <div class="stat-block-label">achievements</div>
+                </div>
+            </div>
+
+            <!-- quick filters -->
+            <div class="library-filters">
+                <button class="filter-chip active">all games</button>
+                <button class="filter-chip">installed</button>
+                <button class="filter-chip">recent</button>
+                <button class="filter-chip">updates available</button>
+                <button class="filter-chip">favorites</button>
+                <button class="filter-chip">collections</button>
+            </div>
+
+            <!-- collection sections -->
+            <section class="library-section">
+                <div class="section-header-with-link">
+                    <h2 class="section-title">recently played</h2>
+                    <a href="#all-recent" class="section-link">see all →</a>
+                </div>
+                <div class="library-grid" id="recent-games">
+                    <!-- populated by games.js -->
+                </div>
+            </section>
+
+            <section class="library-section">
+                <div class="section-header-with-link">
+                    <h2 class="section-title">needs update</h2>
+                    <a href="#all-updates" class="section-link">update all</a>
+                </div>
+                <div class="library-grid" id="update-games">
+                    <!-- populated by games.js -->
+                </div>
+            </section>
+
+            <section class="library-section">
+                <div class="section-header-with-link">
+                    <h2 class="section-title">all games</h2>
+                    <a href="#sort" class="section-link">sort by ▾</a>
+                </div>
+                <div class="library-grid" id="library-grid">
+                    <!-- populated by games.js -->
+                </div>
+            </section>
+
+            <!-- library actions -->
+            <div class="library-actions">
+                <button class="btn">
+                    <span class="btn-icon">+</span>
+                    add games
+                </button>
+                <button class="btn">
+                    <span class="btn-icon">↻</span>
+                    check for updates
+                </button>
+                <button class="btn">
+                    <span class="btn-icon">📊</span>
+                    library stats
+                </button>
+            </div>
+        </main>
+    </div>
+
+    <script src="../assets/js/ui.js"></script>
+    <script src="../assets/js/games.js"></script>
+</body>
+</html>

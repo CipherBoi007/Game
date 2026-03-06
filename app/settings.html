@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>gamescope · settings</title>
+    <link rel="stylesheet" href="../assets/css/base.css">
+    <link rel="stylesheet" href="../assets/css/layout.css">
+    <link rel="stylesheet" href="../assets/css/components.css">
+    <link rel="stylesheet" href="../assets/css/pages.css">
+</head>
+<body>
+    <div class="app-layout">
+        <aside class="app-sidebar">
+            <div class="sidebar-header">
+                <div class="sidebar-logo">gamescope</div>
+            </div>
+
+            <nav class="sidebar-nav">
+                <div class="nav-section">
+                    <a href="dashboard.html" class="nav-item">
+                        <span class="nav-icon">📊</span>
+                        <span>dashboard</span>
+                    </a>
+                    <a href="discover.html" class="nav-item">
+                        <span class="nav-icon">🔍</span>
+                        <span>discover</span>
+                    </a>
+                    <a href="library.html" class="nav-item">
+                        <span class="nav-icon">📚</span>
+                        <span>library</span>
+                    </a>
+                    <a href="settings.html" class="nav-item active">
+                        <span class="nav-icon">⚙️</span>
+                        <span>settings</span>
+                    </a>
+                </div>
+            </nav>
+        </aside>
+
+        <main class="app-main">
+            <div class="main-topbar">
+                <div class="topbar-left">
+                    <h1 class="page-title">settings</h1>
+                </div>
+                <div class="topbar-right">
+                    <div class="settings-version">v2.1.4 · build 234</div>
+                </div>
+            </div>
+
+            <!-- settings navigation -->
+            <div class="settings-nav">
+                <a href="#profile" class="settings-nav-item active">profile</a>
+                <a href="#account" class="settings-nav-item">account</a>
+                <a href="#team" class="settings-nav-item">team</a>
+                <a href="#billing" class="settings-nav-item">billing</a>
+                <a href="#integrations" class="settings-nav-item">integrations</a>
+                <a href="#developer" class="settings-nav-item">developer</a>
+                <a href="#notifications" class="settings-nav-item">notifications</a>
+            </div>
+
+            <!-- settings content -->
+            <div class="settings-content">
+                <!-- profile section -->
+                <section class="settings-section">
+                    <h2 class="settings-section-title">profile information</h2>
+                    
+                    <div class="settings-profile-header">
+                        <div class="profile-avatar-large">
+                            <img src="https://ui-avatars.com/api/?name=Alex+Chen&size=80&background=1e1e1e&color=eaeaea" alt="avatar">
+                            <button class="avatar-edit">edit</button>
+                        </div>
+                        <div class="profile-info-large">
+                            <div class="info-row">
+                                <span class="info-label">member since</span>
+                                <span class="info-value">march 2024</span>
+                            </div>
+                            <div class="info-row">
+                                <span class="info-label">account type</span>
+                                <span class="info-value badge">pro</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="settings-form">
+                        <div class="form-row">
+                            <div class="form-group half">
+                                <label class="form-label">first name</label>
+                                <input type="text" class="input-field" value="Alex">
+                            </div>
+                            <div class="form-group half">
+                                <label class="form-label">last name</label>
+                                <input type="text" class="input-field" value="Chen">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">display name</label>
+                            <input type="text" class="input-field" value="Alex Chen">
+                            <span class="form-hint">this appears on your profile</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">email address</label>
+                            <input type="email" class="input-field" value="alex@stellarforge.com">
+                            <button class="btn btn-small">change email</button>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">bio</label>
+                            <textarea class="textarea-field" rows="3">Lead developer at Stellarforge Games. Building the next generation of strategy games.</textarea>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- preferences section -->
+                <section class="settings-section">
+                    <h2 class="settings-section-title">preferences</h2>
+                    
+                    <div class="preferences-grid">
+                        <div class="preference-item">
+                            <div class="preference-info">
+                                <div class="preference-label">theme</div>
+                                <div class="preference-description">choose your interface theme</div>
+                            </div>
+                            <select class="preference-select">
+                                <option>dark (default)</option>
+                                <option>light</option>
+                                <option>system</option>
+                            </select>
+                        </div>
+
+                        <div class="preference-item">
+                            <div class="preference-info">
+                                <div class="preference-label">language</div>
+                                <div class="preference-description">interface language</div>
+                            </div>
+                            <select class="preference-select">
+                                <option>english (us)</option>
+                                <option>spanish</option>
+                                <option>japanese</option>
+                                <option>chinese</option>
+                            </select>
+                        </div>
+
+                        <div class="preference-item">
+                            <div class="preference-info">
+                                <div class="preference-label">timezone</div>
+                                <div class="preference-description">(UTC-08:00) pacific time</div>
+                            </div>
+                            <button class="btn btn-small">change</button>
+                        </div>
+
+                        <div class="preference-item">
+                            <div class="preference-info">
+                                <div class="preference-label">date format</div>
+                                <div class="preference-description">MM/DD/YYYY</div>
+                            </div>
+                            <select class="preference-select">
+                                <option>MM/DD/YYYY</option>
+                                <option>DD/MM/YYYY</option>
+                                <option>YYYY-MM-DD</option>
+                            </select>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- notification settings -->
+                <section class="settings-section">
+                    <h2 class="settings-section-title">notifications</h2>
+                    
+                    <div class="notification-settings">
+                        <div class="notification-group">
+                            <h3>email notifications</h3>
+                            <label class="toggle-item">
+                                <span class="toggle-label">new releases</span>
+                                <input type="checkbox" class="toggle-input" checked>
+                                <span class="toggle-switch"></span>
+                            </label>
+                            <label class="toggle-item">
+                                <span class="toggle-label">team activity</span>
+                                <input type="checkbox" class="toggle-input" checked>
+                                <span class="toggle-switch"></span>
+                            </label>
+                            <label class="toggle-item">
+                                <span class="toggle-label">marketing emails</span>
+                                <input type="checkbox" class="toggle-input">
+                                <span class="toggle-switch"></span>
+                            </label>
+                        </div>
+
+                        <div class="notification-group">
+                            <h3>in-app notifications</h3>
+                            <label class="toggle-item">
+                                <span class="toggle-label">build completions</span>
+                                <input type="checkbox" class="toggle-input" checked>
+                                <span class="toggle-switch"></span>
+                            </label>
+                            <label class="toggle-item">
+                                <span class="toggle-label">crash reports</span>
+                                <input type="checkbox" class="toggle-input" checked>
+                                <span class="toggle-switch"></span>
+                            </label>
+                            <label class="toggle-item">
+                                <span class="toggle-label">mentions</span>
+                                <input type="checkbox" class="toggle-input" checked>
+                                <span class="toggle-switch"></span>
+                            </label>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- security section -->
+                <section class="settings-section">
+                    <h2 class="settings-section-title">security</h2>
+                    
+                    <div class="security-items">
+                        <div class="security-item">
+                            <div class="security-info">
+                                <div class="security-label">password</div>
+                                <div class="security-value">last changed 3 months ago</div>
+                            </div>
+                            <button class="btn btn-small">change password</button>
+                        </div>
+
+                        <div class="security-item">
+                            <div class="security-info">
+                                <div class="security-label">two-factor authentication</div>
+                                <div class="security-value">disabled</div>
+                            </div>
+                            <button class="btn btn-small btn-primary">enable</button>
+                        </div>
+
+                        <div class="security-item">
+                            <div class="security-info">
+                                <div class="security-label">active sessions</div>
+                                <div class="security-value">3 devices</div>
+                            </div>
+                            <button class="btn btn-small">manage</button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- danger zone -->
+                <section class="settings-section danger-zone">
+                    <h2 class="settings-section-title">danger zone</h2>
+                    
+                    <div class="danger-items">
+                        <div class="danger-item">
+                            <div class="danger-info">
+                                <div class="danger-label">delete account</div>
+                                <div class="danger-description">permanently delete your account and all data</div>
+                            </div>
+                            <button class="btn btn-danger">delete account</button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- save bar -->
+                <div class="settings-save-bar">
+                    <div class="save-status">all changes saved</div>
+                    <div class="save-actions">
+                        <button class="btn">cancel</button>
+                        <button class="btn btn-primary" id="save-settings">save changes</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="../assets/js/ui.js"></script>
+</body>
+</html>
